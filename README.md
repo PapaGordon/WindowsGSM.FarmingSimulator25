@@ -53,7 +53,7 @@ Everything that matters for the game is set in the GIANTS web panel. WindowsGSM 
 
 | | Default |
 | --- | --- |
-| Game port | `10823` to `10825` (UDP) |
+| Game port | `10823` |
 | Web panel | See `dedicatedServer.xml` |
 | Port step between servers in WindowsGSM | `3` |
 | Server status in WindowsGSM | Not available, there's no query |
@@ -80,7 +80,7 @@ With **Embed Console** on, the server manager's output appears in WindowsGSM and
 
 The plugin doesn't create or remove firewall rules. Use WindowsGSM's **Auto Firewall** if your build has it, or open the ports yourself. Router port forwarding is always up to you.
 
-- Only open the game ports your server really uses. By default GIANTS uses UDP `10823` to `10825`.
+- Only open the game ports your server really uses. By default that's port `10823`.
 - Keep the web panel private. Reach it from your local network or a VPN like WireGuard, not from the internet.
 - When you change the port in the GIANTS settings, change your firewall rules too.
 
