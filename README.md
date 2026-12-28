@@ -30,7 +30,7 @@ This plugin installs, updates, starts and stops a Farming Simulator 25 dedicated
 
 ## What you need
 
-- 64-bit Windows and a WindowsGSM build with **Set Account** for SteamCMD. We test with the current [WindowsGSM Evolved](https://github.com/PapaGordon/WindowsGSM-Evolved/releases/latest).
+- 64-bit Windows and a WindowsGSM build with **Set Account** for SteamCMD. Built for [WindowsGSM Evolved](https://github.com/PapaGordon/WindowsGSM-Evolved/releases/latest). Not tested again with 1.25.5.0 yet.
 - A Steam account that owns Farming Simulator 25. There's no separate server download, the server comes with the normal game. If someone wants to play with that account while the server runs, use a separate account and license for the server.
 
 The plugin signs in through WindowsGSM's own SteamCMD login. Encrypted Steam passwords (`steamPassEncrypted`) need WindowsGSM Evolved, or one of our earlier builds from v1.25.4.2 on, and WindowsGSM has to run as the Windows user that encrypted the password. [Steam account and password](https://github.com/PapaGordon/WindowsGSM-Evolved/blob/main/docs/operations/steam-credentials.md) Other builds only read the plain `steamPass` field. Updating this plugin can't change that.
