@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PapaGordon/WindowsGSM/releases/latest"><img src="https://img.shields.io/badge/WindowsGSM-MeFriendos%20latest-38CDD4" alt="Latest MeFriendos WindowsGSM"></a>
+  <a href="https://github.com/PapaGordon/WindowsGSM-Evolved/releases/latest"><img src="https://img.shields.io/badge/WindowsGSM%20Evolved-latest-38CDD4" alt="Latest WindowsGSM Evolved"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.2-80B918" alt="Version 0.1.2"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
 </p>
 
 This plugin installs, updates, starts and stops a Farming Simulator 25 dedicated server from WindowsGSM. The server settings themselves, like name, password, port, slots, map and mods, stay in the official GIANTS web panel.
 
-**Using our [MeFriendos WindowsGSM](https://github.com/PapaGordon/WindowsGSM)?** Then you don't need this plugin. Farming Simulator 25 is built in there, with the same code. Just pick **Farming Simulator 25 Dedicated Server** under **Install**. This plugin is for other WindowsGSM builds.
+**Using [WindowsGSM Evolved](https://github.com/PapaGordon/WindowsGSM-Evolved)?** Then you don't need this plugin. Farming Simulator 25 is built in there, with the same code. Just pick **Farming Simulator 25 Dedicated Server** under **Install**. This plugin is for other WindowsGSM builds.
 
 ## What it does
 
@@ -30,10 +30,10 @@ This plugin installs, updates, starts and stops a Farming Simulator 25 dedicated
 
 ## What you need
 
-- 64-bit Windows and a WindowsGSM build with **Set Account** for SteamCMD. We test with the current [MeFriendos WindowsGSM](https://github.com/PapaGordon/WindowsGSM/releases/latest).
+- 64-bit Windows and a WindowsGSM build with **Set Account** for SteamCMD. We test with the current [WindowsGSM Evolved](https://github.com/PapaGordon/WindowsGSM-Evolved/releases/latest).
 - A Steam account that owns Farming Simulator 25. There's no separate server download, the server comes with the normal game. If someone wants to play with that account while the server runs, use a separate account and license for the server.
 
-The plugin signs in through WindowsGSM's own SteamCMD login. Encrypted Steam passwords (`steamPassEncrypted`) need MeFriendos WindowsGSM v1.25.4.2 or newer, and WindowsGSM has to run as the Windows user that encrypted the password. [Steam account and password](https://github.com/PapaGordon/WindowsGSM/blob/main/docs/operations/steam-credentials.md) Other builds only read the plain `steamPass` field. Updating this plugin can't change that.
+The plugin signs in through WindowsGSM's own SteamCMD login. Encrypted Steam passwords (`steamPassEncrypted`) need WindowsGSM Evolved, or one of our earlier builds from v1.25.4.2 on, and WindowsGSM has to run as the Windows user that encrypted the password. [Steam account and password](https://github.com/PapaGordon/WindowsGSM-Evolved/blob/main/docs/operations/steam-credentials.md) Other builds only read the plain `steamPass` field. Updating this plugin can't change that.
 
 ## Install
 
@@ -101,7 +101,7 @@ The plugin doesn't create or remove firewall rules. Use WindowsGSM's **Auto Fire
 ## Links
 
 - [Releases](https://github.com/PapaGordon/WindowsGSM.FarmingSimulator25/releases)
-- [MeFriendos WindowsGSM](https://github.com/PapaGordon/WindowsGSM)
+- [WindowsGSM Evolved](https://github.com/PapaGordon/WindowsGSM-Evolved)
 - [Farming Simulator](https://www.farming-simulator.com/)
 - [MeFriendos](https://mefriendos.de)
 

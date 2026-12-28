@@ -3,7 +3,7 @@ WindowsGSM.FarmingSimulator25 0.1.2
 
 Runs a Farming Simulator 25 dedicated server with WindowsGSM.
 
-If you use MeFriendos WindowsGSM, you don't need this plugin.
+If you use WindowsGSM Evolved, you don't need this plugin.
 Farming Simulator 25 is already built in there.
 
 Install
